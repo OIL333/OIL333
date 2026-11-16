@@ -64,17 +64,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://oil333.github.io/thai-mods/#aeruta"><img src="https://oil333.github.io/thai-mods/assets/cover-aeruta.jpg" alt="Aeruta" width="100%"></a><br>
+      <b>🥐 Aeruta</b> <sup>ใหม่</sup><br>
+      ✅ พร้อมเล่น · v1.0.0<br>
+      <a href="https://oil333.github.io/thai-mods/#aeruta">ดาวน์โหลด + วิธีติดตั้ง →</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/#nijichizu"><img src="https://oil333.github.io/thai-mods/assets/cover-nijichizu.jpg" alt="Love Live! Nijigasaki High School Idol Club TOKIMEKI Roadmap to the Future" width="100%"></a><br>
-      <b>🌈 Nijigasaki TOKIMEKI Roadmap</b> <sup>ใหม่</sup><br>
+      <b>🌈 Nijigasaki TOKIMEKI Roadmap</b><br>
       ✅ พร้อมเล่น · v1.0.2<br>
       <a href="https://oil333.github.io/thai-mods/#nijichizu">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/#yohanuma"><img src="https://oil333.github.io/thai-mods/assets/cover-yohanuma.jpg" alt="Yohane the Parhelion - NUMAZU in the MIRAGE -" width="100%"></a><br>
       <b>🌊 Yohane the Parhelion</b><br>
       ✅ พร้อมเล่น · v1.0.5<br>
       <a href="https://oil333.github.io/thai-mods/#yohanuma">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
