@@ -16,7 +16,7 @@
     <td width="96" align="center"><a href="https://oil333.github.io/thai-mods/"><img src="https://oil333.github.io/thai-mods/assets/logo-256.png" width="72" alt="TripleT Translate"></a></td>
     <td>
       <b><a href="https://oil333.github.io/thai-mods/">TripleT Translate</a></b> · ม็อดแปลเกมเป็นภาษาไทย<br>
-      ติดตั้งไม่กี่ขั้นตอน โลโก้เกมก็เป็นภาษาไทย ตอนนี้มี 3 เกม: <b>Train45</b>, <b>Yohane the Parhelion</b> และ <b>Love Live! Nijigasaki TOKIMEKI Roadmap to the Future</b><br>
+      ติดตั้งไม่กี่ขั้นตอน โลโก้เกมก็เป็นภาษาไทย ตอนนี้มี 5 เกม: <b>Aeruta</b>, <b>Love Live! Nijigasaki TOKIMEKI Roadmap to the Future</b>, <b>Yohane the Parhelion</b>, <b>Train45</b> และ <b>V-LOVER!</b><br>
       <sub>Godot (GDScript) · Unity + BepInEx (C#) · Python · แปลด้วย AI</sub><br>
       <a href="https://oil333.github.io/thai-mods/">🌐 เว็บไซต์ + ดาวน์โหลด</a> &nbsp;·&nbsp; <a href="https://github.com/OIL333/thai-mods">📦 repo</a>
     </td>
@@ -94,12 +94,17 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://oil333.github.io/thai-mods/adult.html#vlover"><img src="https://oil333.github.io/thai-mods/assets/cover-vlover.jpg" alt="V-LOVER!" width="100%"></a><br>
+      <b>💗 V-LOVER!</b> <sup>18+</sup> <sup>ใหม่</sup><br>
+      ✅ พร้อมเล่น · v1.0.0<br>
+      <a href="https://oil333.github.io/thai-mods/adult.html#vlover">ดาวน์โหลด + วิธีติดตั้ง →</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/adult.html#train45"><img src="https://oil333.github.io/thai-mods/assets/cover-train45.jpg" alt="Train45" width="100%"></a><br>
       <b>🚃 Train45</b> <sup>18+</sup><br>
       ✅ พร้อมเล่น · v1.0.4<br>
       <a href="https://oil333.github.io/thai-mods/adult.html#train45">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
