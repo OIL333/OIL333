@@ -65,7 +65,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/#aeruta"><img src="https://oil333.github.io/thai-mods/assets/cover-aeruta.jpg" alt="Aeruta" width="100%"></a><br>
-      <b>🥐 Aeruta</b> <sup>ใหม่</sup><br>
+      <b>🥐 Aeruta</b><br>
       ✅ พร้อมเล่น · v1.0.0<br>
       <a href="https://oil333.github.io/thai-mods/#aeruta">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
@@ -95,7 +95,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/adult.html#vlover"><img src="https://oil333.github.io/thai-mods/assets/cover-vlover.jpg" alt="V-LOVER!" width="100%"></a><br>
-      <b>💗 V-LOVER!</b> <sup>18+</sup> <sup>ใหม่</sup><br>
+      <b>💗 V-LOVER!</b> <sup>18+</sup><br>
       ✅ พร้อมเล่น · v1.0.0<br>
       <a href="https://oil333.github.io/thai-mods/adult.html#vlover">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
