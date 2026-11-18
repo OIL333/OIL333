@@ -102,7 +102,7 @@
     <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/adult.html#train45"><img src="https://oil333.github.io/thai-mods/assets/cover-train45.jpg" alt="Train45" width="100%"></a><br>
       <b>🚃 Train45</b> <sup>18+</sup><br>
-      ✅ พร้อมเล่น · v1.0.4<br>
+      ✅ พร้อมเล่น · v1.0.5<br>
       <a href="https://oil333.github.io/thai-mods/adult.html#train45">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
   </tr>
