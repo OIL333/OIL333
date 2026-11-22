@@ -96,7 +96,7 @@
     <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/adult.html#vlover"><img src="https://oil333.github.io/thai-mods/assets/cover-vlover.jpg" alt="V-LOVER!" width="100%"></a><br>
       <b>💗 V-LOVER!</b> <sup>18+</sup><br>
-      ✅ พร้อมเล่น · v1.0.0<br>
+      ✅ พร้อมเล่น · v1.0.1<br>
       <a href="https://oil333.github.io/thai-mods/adult.html#vlover">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
     <td width="50%" valign="top">
