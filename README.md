@@ -122,8 +122,8 @@
   <tr>
     <td colspan="2" align="center" valign="top">
       <a href="https://oil333.github.io/thai-mods/adult.html#kindredspirits"><img src="https://oil333.github.io/thai-mods/assets/cover-kindredspirits.jpg" alt="Kindred Spirits on the Roof" width="60%"></a><br>
-      <b>👻 Kindred Spirits on the Roof</b> <sup>18+</sup><br>
-      ✅ พร้อมเล่น · v1.0.0<br>
+      <b>👻 Kindred Spirits on the Roof (+ Full Chorus)</b> <sup>18+</sup><br>
+      ✅ พร้อมเล่น · v1.0.1<br>
       <a href="https://oil333.github.io/thai-mods/adult.html#kindredspirits">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
   </tr>
