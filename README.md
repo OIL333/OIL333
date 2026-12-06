@@ -66,7 +66,7 @@
     <td colspan="2" align="center" valign="top">
       <a href="https://oil333.github.io/thai-mods/#lilgatorgame"><img src="https://oil333.github.io/thai-mods/assets/cover-lilgatorgame.jpg" alt="Lil Gator Game (+ DLC: In the Dark)" width="60%"></a><br>
       <b>🐊 Lil Gator Game (+ DLC: In the Dark)</b><br>
-      ✅ พร้อมเล่น · v1.0.0<br>
+      ✅ พร้อมเล่น · v1.0.1<br>
       <a href="https://oil333.github.io/thai-mods/#lilgatorgame">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
   </tr>
