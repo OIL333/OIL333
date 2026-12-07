@@ -16,7 +16,7 @@
     <td width="96" align="center"><a href="https://oil333.github.io/thai-mods/"><img src="https://oil333.github.io/thai-mods/assets/logo-256.png" width="72" alt="TripleT Translate"></a></td>
     <td>
       <b><a href="https://oil333.github.io/thai-mods/">TripleT Translate</a></b> · ม็อดแปลเกมเป็นภาษาไทย<br>
-      ติดตั้งไม่กี่ขั้นตอน โลโก้เกมก็เป็นภาษาไทย ตอนนี้มี 10 เกม: <b>Lil Gator Game</b>, <b>Summer Pockets REFLECTION BLUE</b>, <b>Kindred Spirits on the Roof</b>, <b>VA-11 Hall-A</b>, <b>I Just Want to be Single!!</b>, <b>Aeruta</b>, <b>Love Live! Nijigasaki TOKIMEKI Roadmap to the Future</b>, <b>Yohane the Parhelion</b>, <b>Train45</b> และ <b>V-LOVER!</b><br>
+      ติดตั้งไม่กี่ขั้นตอน โลโก้เกมก็เป็นภาษาไทย ตอนนี้มี 11 เกม: <b>Undusted: Letters from the Past</b>, <b>Lil Gator Game</b>, <b>Summer Pockets REFLECTION BLUE</b>, <b>Kindred Spirits on the Roof</b>, <b>VA-11 Hall-A</b>, <b>I Just Want to be Single!!</b>, <b>Aeruta</b>, <b>Love Live! Nijigasaki TOKIMEKI Roadmap to the Future</b>, <b>Yohane the Parhelion</b>, <b>Train45</b> และ <b>V-LOVER!</b><br>
       <sub>LucaSystem · GameMaker · Ren'Py · Godot (GDScript) · Unity + BepInEx (C#) · Python · แปลด้วย AI</sub><br>
       <a href="https://oil333.github.io/thai-mods/">🌐 เว็บไซต์ + ดาวน์โหลด</a> &nbsp;·&nbsp; <a href="https://github.com/OIL333/thai-mods">📦 repo</a>
     </td>
@@ -63,8 +63,14 @@
 
 <table>
   <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://oil333.github.io/thai-mods/#lilgatorgame"><img src="https://oil333.github.io/thai-mods/assets/cover-lilgatorgame.jpg" alt="Lil Gator Game (+ DLC: In the Dark)" width="60%"></a><br>
+    <td width="50%" valign="top">
+      <a href="https://oil333.github.io/thai-mods/#undusted"><img src="https://oil333.github.io/thai-mods/assets/cover-undusted.jpg" alt="Undusted: Letters from the Past" width="100%"></a><br>
+      <b>🧹 Undusted: Letters from the Past</b><br>
+      ✅ พร้อมเล่น · v1.0.0<br>
+      <a href="https://oil333.github.io/thai-mods/#undusted">ดาวน์โหลด + วิธีติดตั้ง →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://oil333.github.io/thai-mods/#lilgatorgame"><img src="https://oil333.github.io/thai-mods/assets/cover-lilgatorgame.jpg" alt="Lil Gator Game (+ DLC: In the Dark)" width="100%"></a><br>
       <b>🐊 Lil Gator Game (+ DLC: In the Dark)</b><br>
       ✅ พร้อมเล่น · v1.0.1<br>
       <a href="https://oil333.github.io/thai-mods/#lilgatorgame">ดาวน์โหลด + วิธีติดตั้ง →</a>
