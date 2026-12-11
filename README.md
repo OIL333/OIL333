@@ -66,7 +66,7 @@
     <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/#undusted"><img src="https://oil333.github.io/thai-mods/assets/cover-undusted.jpg" alt="Undusted: Letters from the Past" width="100%"></a><br>
       <b>🧹 Undusted: Letters from the Past</b><br>
-      ✅ พร้อมเล่น · v1.0.0<br>
+      ✅ พร้อมเล่น · v1.0.1<br>
       <a href="https://oil333.github.io/thai-mods/#undusted">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
     <td width="50%" valign="top">
