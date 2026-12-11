@@ -100,7 +100,7 @@
     <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/#aeruta"><img src="https://oil333.github.io/thai-mods/assets/cover-aeruta.jpg" alt="Aeruta" width="100%"></a><br>
       <b>🥐 Aeruta</b><br>
-      ✅ พร้อมเล่น · v1.0.0<br>
+      ✅ พร้อมเล่น · v1.1.0<br>
       <a href="https://oil333.github.io/thai-mods/#aeruta">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
   </tr>
