@@ -66,7 +66,7 @@
     <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/#helltaker"><img src="https://oil333.github.io/thai-mods/assets/cover-helltaker.jpg" alt="Helltaker" width="100%"></a><br>
       <b>😈 Helltaker</b><br>
-      ✅ พร้อมเล่น · v1.0.0<br>
+      ✅ พร้อมเล่น · v1.0.1<br>
       <a href="https://oil333.github.io/thai-mods/#helltaker">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
     <td width="50%" valign="top">
