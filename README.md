@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="banner.png" alt="สวัสดีครับ ผมชื่อ OIL333 — ทำโปรแกรม เว็บแอป และม็อดแปลเกมเป็นภาษาไทย" width="100%">
+  <img src="banner.png" alt="สวัสดีครับ ผมชื่อ OIL333 — สร้างเว็บแอป AI และม็อดแปลเกมเป็นภาษาไทย" width="100%">
 </p>
 
 <p align="center">
-  ชอบสร้างของที่ใช้ได้จริงในชีวิตประจำวัน ตั้งแต่โปรแกรมบน Windows เว็บแอปที่ใช้ AI<br>
+  ชอบสร้างของที่ใช้ได้จริงในชีวิตประจำวัน ตั้งแต่เว็บแอปที่ใช้ AI<br>
   ไปจนถึงม็อดที่ทำให้เล่นเกมเป็นภาษาไทยได้
 </p>
 
@@ -15,10 +15,10 @@
   <tr>
     <td width="96" align="center"><a href="https://oil333.github.io/thai-mods/"><img src="https://oil333.github.io/thai-mods/assets/logo-256.png" width="72" alt="TripleT Translate"></a></td>
     <td>
-      <b><a href="https://oil333.github.io/thai-mods/">TripleT Translate</a></b> · ม็อดแปลเกมเป็นภาษาไทย<br>
+      <b><a href="https://oil333.github.io/thai-mods/">ทริปเพิลที ทรานสเลต (TripleT Translate)</a></b> · ม็อดแปลเกมเป็นภาษาไทย<br>
       ติดตั้งไม่กี่ขั้นตอน โลโก้เกมก็เป็นภาษาไทย ตอนนี้มี 13 เกม: <b>Quickie: A Love Hotel Story</b>, <b>Helltaker</b>, <b>Undusted: Letters from the Past</b>, <b>Lil Gator Game</b>, <b>Summer Pockets REFLECTION BLUE</b>, <b>Kindred Spirits on the Roof</b>, <b>VA-11 Hall-A</b>, <b>I Just Want to be Single!!</b>, <b>Aeruta</b>, <b>Love Live! Nijigasaki TOKIMEKI Roadmap to the Future</b>, <b>Yohane the Parhelion</b>, <b>Train45</b> และ <b>V-LOVER!</b><br>
       <sub>LucaSystem · GameMaker · Ren'Py · Godot (GDScript) · Unity + BepInEx (C#) · Python · แปลด้วย AI</sub><br>
-      <a href="https://oil333.github.io/thai-mods/">🌐 เว็บไซต์ + ดาวน์โหลด</a> &nbsp;·&nbsp; <a href="https://github.com/OIL333/thai-mods">📦 repo</a>
+      <a href="https://oil333.github.io/thai-mods/">🌐 เว็บไซต์ + ดาวน์โหลด</a> &nbsp;·&nbsp; <a href="https://oil333.github.io/thai-mods/covers.html">🎨 ปกและโลโก้ Steam</a> &nbsp;·&nbsp; <a href="https://github.com/OIL333/thai-mods">📦 repo</a>
     </td>
   </tr>
   <tr>
@@ -30,14 +30,6 @@
       <a href="https://eat-mindfully.web.app">🌐 ลองใช้งาน</a>
     </td>
   </tr>
-  <tr>
-    <td width="96" align="center"><img src="icon-liam.png" width="72" alt="LIAM Cleaner"></td>
-    <td>
-      <b>LIAM Cleaner</b> · โปรแกรมล้างไฟล์ขยะบน Windows แบบปลอดภัย<br>
-      สแกนไฟล์ขยะ 7 หมวด ย้ายลงถังขยะเป็นค่าเริ่มต้นจึงกู้คืนได้เสมอ ข้ามไฟล์ที่กำลังใช้งาน และปักหมุดไฟล์ที่ไม่อยากให้แตะได้<br>
-      <sub>Tauri 2 · Rust · React</sub>
-    </td>
-  </tr>
 </table>
 
 <br>
@@ -45,8 +37,6 @@
 ## 🧰 เครื่องมือที่ใช้บ่อย
 
 <p>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
@@ -125,7 +115,12 @@
       ✅ พร้อมเล่น · v1.0.7<br>
       <a href="https://oil333.github.io/thai-mods/#yohanuma">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://oil333.github.io/thai-mods/covers.html"><img src="https://oil333.github.io/thai-mods/assets/og-covers.jpg" alt="ปกและโลโก้คลัง Steam ภาษาไทย" width="100%"></a><br>
+      <b>🎨 ปกและโลโก้คลัง Steam ภาษาไทย</b><br>
+      ✅ แจกฟรี · ครบทั้ง 13 เกม<br>
+      <a href="https://oil333.github.io/thai-mods/covers.html">เลือกโหลดปก + โลโก้ →</a>
+    </td>
   </tr>
 </table>
 
@@ -170,6 +165,7 @@
 
 <p align="center">
   <a href="https://oil333.github.io/thai-mods/report.html"><b>📮 ติดต่อ / แจ้งปัญหา</b></a> &nbsp;·&nbsp;
+  <a href="https://m.me/TripleT.Translate"><b>💬 Messenger</b></a> &nbsp;·&nbsp;
   <a href="https://oil333.github.io/thai-mods/donate.html"><b>🍵 เลี้ยงชาเขียว</b></a> &nbsp;·&nbsp;
   <a href="https://www.facebook.com/TripleT.Translate/"><b>📘 เพจ Facebook</b></a>
 </p>
