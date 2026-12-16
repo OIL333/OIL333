@@ -112,7 +112,7 @@
     <td width="50%" valign="top">
       <a href="https://oil333.github.io/thai-mods/#nijichizu"><img src="https://oil333.github.io/thai-mods/assets/cover-nijichizu.jpg" alt="Love Live! Nijigasaki High School Idol Club TOKIMEKI Roadmap to the Future" width="100%"></a><br>
       <b>🌈 Nijigasaki TOKIMEKI Roadmap</b><br>
-      ✅ พร้อมเล่น · v1.0.2<br>
+      ✅ พร้อมเล่น · v1.0.3<br>
       <a href="https://oil333.github.io/thai-mods/#nijichizu">ดาวน์โหลด + วิธีติดตั้ง →</a>
     </td>
     <td width="50%" valign="top">
