@@ -132,7 +132,7 @@
     <td width="50%" align="center" valign="top">
       <a href="https://oil333.github.io/thai-mods/covers.html"><img src="https://oil333.github.io/thai-mods/assets/og-covers.jpg" alt="ปกและโลโก้คลัง Steam ภาษาไทย" width="55%"></a><br>
       <b>🎨 ปกและโลโก้คลัง Steam ภาษาไทย</b><br>
-      ✅ แจกฟรี · ครบทั้ง 14 เกม<br>
+      ✅ แจกฟรี · ครบทั้ง 15 เกม<br>
       <a href="https://oil333.github.io/thai-mods/covers.html">เลือกโหลดปก + โลโก้ →</a>
     </td>
   </tr>
