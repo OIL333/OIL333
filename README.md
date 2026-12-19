@@ -61,8 +61,8 @@
 <tr><td><a href="https://oil333.github.io/thai-mods/#helltaker">Helltaker</a><br>✅ พร้อมเล่น · v1.0.1</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#undusted">Undusted: Letters from the Past</a><br>✅ พร้อมเล่น · v1.0.1</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#lilgatorgame">Lil Gator Game (+ DLC: In the Dark)</a><br>✅ พร้อมเล่น · v1.0.2</td></tr>
-<tr><td><a href="https://oil333.github.io/thai-mods/#summerpocketsrb">Summer Pockets REFLECTION BLUE</a><br>✅ พร้อมเล่น · v1.0.0</td></tr>
-<tr><td><a href="https://oil333.github.io/thai-mods/#va11halla">VA-11 Hall-A: Cyberpunk Bartender Action</a><br>✅ พร้อมเล่น · v1.0.0</td></tr>
+<tr><td><a href="https://oil333.github.io/thai-mods/#summerpocketsrb">Summer Pockets REFLECTION BLUE</a><br>✅ พร้อมเล่น · v1.0.1</td></tr>
+<tr><td><a href="https://oil333.github.io/thai-mods/#va11halla">VA-11 Hall-A: Cyberpunk Bartender Action</a><br>✅ พร้อมเล่น · v1.0.1</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#ijwtbs">I Just Want to be Single!! - Season One</a><br>✅ พร้อมเล่น · v1.0.0</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#aeruta">Aeruta</a><br>✅ พร้อมเล่น · v1.1.1</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#nijichizu">Love Live! Nijigasaki High School Idol Club TOKIMEKI Roadmap to the Future</a><br>✅ พร้อมเล่น · v1.0.4</td></tr>
