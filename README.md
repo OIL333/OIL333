@@ -74,7 +74,7 @@
 <table>
 <tr><td><a href="https://oil333.github.io/thai-mods/adult.html#quickie">Quickie: A Love Hotel Story</a><br>✅ พร้อมเล่น · v1.0.0</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/adult.html#kindredspirits">Kindred Spirits on the Roof (+ DLC: Full Chorus)</a><br>✅ พร้อมเล่น · v1.0.1</td></tr>
-<tr><td><a href="https://oil333.github.io/thai-mods/adult.html#vlover">V-LOVER!</a><br>✅ พร้อมเล่น · v1.0.3</td></tr>
+<tr><td><a href="https://oil333.github.io/thai-mods/adult.html#vlover">V-LOVER!</a><br>✅ พร้อมเล่น · v1.0.4</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/adult.html#train45">Train45</a><br>✅ พร้อมเล่น · v1.0.5</td></tr>
 </table>
 
