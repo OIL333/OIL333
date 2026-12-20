@@ -66,7 +66,7 @@
 <tr><td><a href="https://oil333.github.io/thai-mods/#ijwtbs">I Just Want to be Single!! - Season One</a><br>✅ พร้อมเล่น · v1.0.0</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#aeruta">Aeruta</a><br>✅ พร้อมเล่น · v1.1.1</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#nijichizu">Love Live! Nijigasaki High School Idol Club TOKIMEKI Roadmap to the Future</a><br>✅ พร้อมเล่น · v1.0.4</td></tr>
-<tr><td><a href="https://oil333.github.io/thai-mods/#yohanuma">Yohane the Parhelion - NUMAZU in the MIRAGE -</a><br>✅ พร้อมเล่น · v1.0.7</td></tr>
+<tr><td><a href="https://oil333.github.io/thai-mods/#yohanuma">Yohane the Parhelion - NUMAZU in the MIRAGE -</a><br>✅ พร้อมเล่น · v1.0.8</td></tr>
 </table>
 
 ### 🔞 ม็อดเกม 18+
