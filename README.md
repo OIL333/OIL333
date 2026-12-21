@@ -51,13 +51,13 @@
 
 ## 🎮 ม็อดแปลไทยที่แจกอยู่
 
-<a href="https://oil333.github.io/thai-mods/"><img src="https://oil333.github.io/thai-mods/assets/cover-mouthwashing.jpg" width="24%" alt="Mouthwashing"></a> <a href="https://oil333.github.io/thai-mods/"><img src="https://oil333.github.io/thai-mods/assets/cover-tevi.jpg" width="24%" alt="TEVI (+ DLC: Fauna Arcana)"></a> <a href="https://oil333.github.io/thai-mods/"><img src="https://oil333.github.io/thai-mods/assets/cover-helltaker.jpg" width="24%" alt="Helltaker"></a> <a href="https://oil333.github.io/thai-mods/"><img src="https://oil333.github.io/thai-mods/assets/cover-lilgatorgame.jpg" width="24%" alt="Lil Gator Game (+ DLC: In the Dark)"></a>
+<a href="https://oil333.github.io/thai-mods/#yohanuma"><img src="https://oil333.github.io/thai-mods/assets/cover-yohanuma.jpg" width="24%" alt="Yohane the Parhelion - NUMAZU in the MIRAGE -"></a> <a href="https://oil333.github.io/thai-mods/#nijichizu"><img src="https://oil333.github.io/thai-mods/assets/cover-nijichizu.jpg" width="24%" alt="Love Live! Nijigasaki High School Idol Club TOKIMEKI Roadmap to the Future"></a> <a href="https://oil333.github.io/thai-mods/#va11halla"><img src="https://oil333.github.io/thai-mods/assets/cover-va11halla.jpg" width="24%" alt="VA-11 Hall-A: Cyberpunk Bartender Action"></a> <a href="https://oil333.github.io/thai-mods/#helltaker"><img src="https://oil333.github.io/thai-mods/assets/cover-helltaker.jpg" width="24%" alt="Helltaker"></a>
 
 ### เกมทั่วไป
 
 <table>
-<tr><td><a href="https://oil333.github.io/thai-mods/#tevi">TEVI (+ DLC: Fauna Arcana)</a><br>✅ พร้อมเล่น · v1.0.0</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#mouthwashing">Mouthwashing</a><br>✅ พร้อมเล่น · v1.0.0</td></tr>
+<tr><td><a href="https://oil333.github.io/thai-mods/#tevi">TEVI (+ DLC: Fauna Arcana)</a><br>✅ พร้อมเล่น · v1.0.0</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#helltaker">Helltaker</a><br>✅ พร้อมเล่น · v1.0.2</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#undusted">Undusted: Letters from the Past</a><br>✅ พร้อมเล่น · v1.0.1</td></tr>
 <tr><td><a href="https://oil333.github.io/thai-mods/#lilgatorgame">Lil Gator Game (+ DLC: In the Dark)</a><br>✅ พร้อมเล่น · v1.0.2</td></tr>
@@ -86,5 +86,7 @@
   <a href="https://oil333.github.io/thai-mods/report.html"><b>📮 ติดต่อ / แจ้งปัญหา</b></a> &nbsp;·&nbsp;
   <a href="https://m.me/TripleT.Translate"><b>💬 Messenger</b></a> &nbsp;·&nbsp;
   <a href="https://oil333.github.io/thai-mods/donate.html"><b>🍵 เลี้ยงชาเขียว</b></a> &nbsp;·&nbsp;
-  <a href="https://www.facebook.com/TripleT.Translate/"><b>📘 เพจ Facebook</b></a>
+  <a href="https://www.facebook.com/TripleT.Translate/"><b>📘 เพจ Facebook</b></a> &nbsp;·&nbsp;
+  <a href="https://www.tiktok.com/@oil333.th"><b>🎵 TikTok</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@OIL333"><b>▶️ YouTube</b></a>
 </p>
